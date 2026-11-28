@@ -1,0 +1,10 @@
+figure.public-presentation{box-sizing:border-box;max-width:100%;margin:1.25em 0;padding:0;overflow:hidden;border:1px solid var(--separator,#80808066);border-radius:12px}
+.public-presentation>figcaption,.public-slide-controls{padding:6px 12px;font:500 14px/1.4 system-ui,sans-serif}
+.public-presentation>iframe,.public-presentation>video{display:block;width:100%;height:auto;aspect-ratio:16/9;margin:0;border:0;background:#17181b}
+.public-presentation [hidden]{display:none!important}
+.public-slide-controls{display:flex;align-items:center;gap:4px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.public-slide-controls button,.public-slide-controls a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:40px;padding:0 8px;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.public-slide-controls :is([data-prev],[data-next]){min-width:40px;font-size:22px}
+.public-slide-controls button:disabled{opacity:.4;cursor:default}
+.public-slide-controls a{margin-inline-start:auto;text-decoration:underline}
+.public-slide-controls :focus-visible{outline:2px solid currentColor;outline-offset:-2px}
